@@ -1,0 +1,11 @@
+My Scale Solar System
+
+Planet, Moon and Sun maps by Solar System Scope, https://www.solarsystemscope.com/textures/
+Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/
+Earth combines the day and cloud maps with enhanced color. The game adds lighting and rim colors.
+
+Built with Godot Engine, https://godotengine.org/license/
+
+Pluto map PIA11707 by NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute.
+https://science.nasa.gov/image-detail/amf-pia11707/
+Dark blue-gray marks missing polar coverage.
